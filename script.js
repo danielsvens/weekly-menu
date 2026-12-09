@@ -5,11 +5,11 @@ var weeklyMenus = [
   {
     // Vecka 1 i rotationen
     days: [
-      { day: "Måndag", dish: "Spagetti och köttfärssås", desc: "Klassisk pasta med rik köttfärssås och riven parmesan." },
-      { day: "Tisdag", dish: "Fläskfilégryta med champinjoner", desc: "Krämig gräddgryta med dijon, timjan och ris." },
-      { day: "Onsdag", dish: "Lax med potatis och morötter", desc: "Ugnsbakad lax, kokt potatis och smörglaserade morötter." },
-      { day: "Torsdag", dish: "Pannkakor med sylt & grädde", desc: "Klassiska tunna pannkakor med hallonsylt och vispgrädde." },
-      { day: "Fredag", dish: "Hamburgare med pommes", desc: "Saftig hemgjord burgare, krispiga pommes och tillbehör." },
+      { day: "Måndag", dish: "Fläskfilegryta med champinjoner", desc: "Krämig gräddgryta med dijon, timjan och ris." },
+      { day: "Tisdag", dish: "Carbonara", desc: "Silkeslen pasta med ägg, pancetta och pecorino." },
+      { day: "Onsdag", dish: "Lax m. potatis och morötter", desc: "Ugnsbakad lax, kokt potatis och smörglaserade morötter." },
+      { day: "Torsdag", dish: "Pannkakor m. Sylt & Grädde", desc: "Klassiska tunna pannkakor med hallonsylt och vispgrädde." },
+      { day: "Fredag", dish: "Hamburgare m. pommes", desc: "Saftig hemgjord burgare, krispiga pommes och tillbehör." },
       { day: "Lördag", dish: "—", desc: "Fritt val / rester." },
       { day: "Söndag", dish: "—", desc: "Fritt val / rester." }
     ]
@@ -18,9 +18,9 @@ var weeklyMenus = [
     // Vecka 2 i rotationen
     days: [
       { day: "Måndag", dish: "Korvstroganoff", desc: "Krämig tomatsås med falukorv, serveras med ris." },
-      { day: "Tisdag", dish: "Fried rice med grönsaker och ägg", desc: "Wokat ris med färska grönsaker, ägg och sojasmak." },
-      { day: "Onsdag", dish: "Fish and chips", desc: "Frasig panerad fisk med pommes, morötter och ärtor." },
-      { day: "Torsdag", dish: "Carbonara", desc: "Silkeslen pasta med ägg, pancetta och pecorino." },
+      { day: "Tisdag", dish: "Macaronilåda", desc: "" },
+      { day: "Onsdag", dish: "Fish and chips, morötter och ärtor", desc: "Frasig panerad fisk med pommes, morötter och ärtor." },
+      { day: "Torsdag", dish: "", desc: "" },
       { day: "Fredag", dish: "Tacos", desc: "Mjuka och hårda skal med alla tillbehör." },
       { day: "Lördag", dish: "—", desc: "Fritt val / rester." },
       { day: "Söndag", dish: "—", desc: "Fritt val / rester." }
@@ -29,11 +29,11 @@ var weeklyMenus = [
   {
     // Vecka 3 i rotationen
     days: [
-      { day: "Måndag", dish: "Kycklingcurrygryta i kokosmjölk", desc: "Mild curry med paprika och koriander, serveras med jasminris." },
+      { day: "Måndag", dish: "Kycklingcurrygryta i kokosmjölk m ris", desc: "Mild curry med paprika och koriander, serveras med jasminris." },
       { day: "Tisdag", dish: "Lasagne", desc: "Ugnsgratinerad lasagne med köttfärs och bechamelsås." },
       { day: "Onsdag", dish: "Pad thai", desc: "Risnudlar med jordnötter, lime, vårlök och ägg." },
       { day: "Torsdag", dish: "Fiskgratäng", desc: "Ugnsbakad fisk i gräddig sås med krämigt potatismos." },
-      { day: "Fredag", dish: "Köttbullar med potatis & gräddsås", desc: "Hemlagade köttbullar med lingonsylt och inlagd gurka." },
+      { day: "Fredag", dish: "Köttbullar, potatis, gräddsås", desc: "Hemlagade köttbullar med lingonsylt och inlagd gurka." },
       { day: "Lördag", dish: "—", desc: "Fritt val / rester." },
       { day: "Söndag", dish: "Pappas kokbok", desc: "Överraskning ur pappas egen kokbok." }
     ]
@@ -41,10 +41,10 @@ var weeklyMenus = [
   {
     // Vecka 4 i rotationen
     days: [
-      { day: "Måndag", dish: "Kycklingpasta med broccoli", desc: "Krämig pasta med kyckling, broccoli och parmesan." },
-      { day: "Tisdag", dish: "Boeuf bourguignon", desc: "Långkokt fransk oxgryta med rödvin, bacon och svamp." },
+      { day: "Måndag", dish: "", desc: "" },
+      { day: "Tisdag", dish: "Ghorme sabzi", desc: "" },
       { day: "Onsdag", dish: "Fiskpinnar med potatismos", desc: "Krispiga fiskpinnar, krämigt mos och gröna ärtor." },
-      { day: "Torsdag", dish: "Raggmunk med fläsk och sylt", desc: "Knapriga rårakor med stekt sidfläsk och lingonsylt." },
+      { day: "Torsdag", dish: "Raggmunk m fläsk och sylt", desc: "Knapriga rårakor med stekt sidfläsk och lingonsylt." },
       { day: "Fredag", dish: "Tacopaj", desc: "Ugnspaj med kryddig färs, majs och gratinerad ost." },
       { day: "Lördag", dish: "—", desc: "Fritt val / rester." },
       { day: "Söndag", dish: "—", desc: "Fritt val / rester." }
@@ -54,8 +54,8 @@ var weeklyMenus = [
     // Vecka 5 i rotationen
     days: [
       { day: "Måndag", dish: "Chili con carne", desc: "Rustik gryta med nötfärs, bönor, majs och lime." },
-      { day: "Tisdag", dish: "Linssoppa", desc: "Värmande soppa med röda linser, spiskummin och curry." },
-      { day: "Onsdag", dish: "Pasta med fetaost, tomat & basilika", desc: "Ugnsbakad fetaost med körsbärstomater och al dente pasta." },
+      { day: "Tisdag", dish: "Lax med couscoussallad", desc: "" },
+      { day: "Onsdag", dish: "Lemonpasta", desc: "" },
       { day: "Torsdag", dish: "Paneer butter masala", desc: "Indisk gryta med paneer i krämig tomatsås, serveras med ris." },
       { day: "Fredag", dish: "Fish taco", desc: "Krispig fisk i mjuka tortillas med slaw och limemajo." },
       { day: "Lördag", dish: "—", desc: "Fritt val / rester." },
@@ -65,10 +65,10 @@ var weeklyMenus = [
   {
     // Vecka 6 i rotationen
     days: [
-      { day: "Måndag", dish: "Blomkålsgryta med ris", desc: "Kryddig vegetarisk gryta med blomkål och basmatiris." },
-      { day: "Tisdag", dish: "Fetaostpaj med broccoli", desc: "Matig paj med fetaost, broccoli och färska örter." },
-      { day: "Onsdag", dish: "Wok med räkor", desc: "Wokade räkor med krispiga grönsaker och sojasmak." },
-      { day: "Torsdag", dish: "Pyttipanna med rödbetor", desc: "Klassisk pyttipanna med stekt ägg och inlagda rödbetor." },
+      { day: "Måndag", dish: "Spagetti och köttfärssås", desc: "Klassisk pasta med rik köttfärssås och riven parmesan." },
+      { day: "Tisdag", dish: "Fetaostpaj m broccoli, kyckling", desc: "" },
+      { day: "Onsdag", dish: "Pyttipanna m rödbetor", desc: "Klassisk pyttipanna med stekt ägg och inlagda rödbetor." },
+      { day: "Torsdag", dish: "Quesedillas med kyckling", desc: "" },
       { day: "Fredag", dish: "Pasta med frikadeller i tomatsås", desc: "Små köttbullar i rik tomatsås med spaghetti." },
       { day: "Lördag", dish: "—", desc: "Fritt val / rester." },
       { day: "Söndag", dish: "Persiskt", desc: "Persisk middag med saffransris och kryddigt kött." }
